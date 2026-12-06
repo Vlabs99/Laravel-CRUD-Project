@@ -9,6 +9,6 @@ class Pizza extends Model
     protected $fillable = [
         'name',
         'size',
-        'price'
+        'price',
     ];
 }
